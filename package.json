@@ -1,0 +1,13 @@
+﻿{
+  "name": "asm",
+  "version": "1.0.0",
+  "description": "Passive external attack-surface monitor (subdomains from Certificate Transparency + posture) on Cloudflare Workers.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": ["security", "attack-surface", "asm", "subdomain-enumeration", "certificate-transparency", "osint", "cloudflare-workers", "recon"],
+  "author": "Morariu Andrei Raul",
+  "license": "MIT"
+}
